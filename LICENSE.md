@@ -1,6 +1,6 @@
 # Karcytics License Agreement
 
-Version 2026-11-26.1 · applies to Karcytics 2.2.0 and later
+Version 2026-12-04.1 · applies to Karcytics 2.2.4 and later
 
 Copyright © 2025–2026 Kalaimaran Balasothy. All rights reserved.
 
@@ -12,11 +12,13 @@ Earlier versions of Karcytics that were released under the PolyForm Noncommercia
 
 The Software runs only with a valid license file issued by the Licensor or by an instructor authorized by the Licensor. Each license file states its type, the licensee, the modules it covers, and the date until which it covers updates ("the update period"). The license types are:
 
-**Class license.** Issued to a course at an accredited educational institution and shared with the students enrolled in that course. It lets each enrolled student, teaching assistant and instructor use the covered modules for learning, coursework and non-commercial academic research.
+**Class license.** Issued to a course at an accredited educational institution and shared with the students enrolled in that course. It lets each enrolled student, teaching assistant and instructor use the covered modules for learning and coursework in that course, including research projects that are part of the course. Research outside the course needs an academic license.
 
-**Educator license.** Issued to one named instructor or teaching staff member at an accredited educational institution. It lets that person use the covered modules to prepare and teach courses and for non-commercial academic research, on up to the number of computers stated in the license.
+**Educator license.** Issued to one named instructor or teaching staff member at an accredited educational institution. It lets that person use the covered modules to prepare and teach courses, on up to the number of computers stated in the license. Research needs an academic license.
 
-**Academic license.** Issued to one named researcher, or a research group, at an accredited university, college, hospital research institute or non-profit research institute. It lets the named people use the covered modules for non-commercial academic research and for publishing its results, on up to the number of computers stated in the license. Research done on behalf of a company, or under an agreement that gives a company rights to the results, is commercial use and is not covered.
+**Academic license.** Issued to one named researcher, or a research group, at an accredited university, college, hospital research institute or non-profit research institute. It lets the named people use the covered modules for non-commercial academic research and for publishing its results, on up to the number of computers stated in the license. Research done on behalf of a company, or under an agreement that gives a company rights to the results, is commercial use and is not covered. Academic licenses are paid licenses; the price and the update period are set when the license is issued.
+
+**Team license.** Issued to one named member of the Karcytics team, such as a developer, scientist or outreach member. It lets that person use the Software to build, test, document and demonstrate Karcytics, on up to the number of computers stated in the license. It must be renewed online periodically, and it ends when the person leaves the team; the Licensor may then revoke it. A team license does not cover the member's own commercial work outside Karcytics.
 
 **Commercial license.** Required for any use by or for a company or other for-profit organization, or for any use in the course of providing paid services. Commercial licenses are granted only under a separate written agreement with the Licensor. Using a class, educator or academic license for commercial purposes is not permitted.
 
